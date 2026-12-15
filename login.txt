@@ -7,7 +7,7 @@ public class UserLogin {
 
         Scanner sc = new Scanner(System.in);
 
-        String correctUsername = "admin";
+        String correctUsername = "administrator";
         String correctPassword = "admin123";
 
         System.out.println("===== USER LOGIN =====");
